@@ -1,45 +1,45 @@
 {
-  "lastChecked": "2026-12-05T02:33:42Z",
+  "lastChecked": "2026-12-05T11:26:57Z",
   "components": {
     "argocd": {
       "name": "ArgoCD",
       "url": "https://argocd.plateng.dev",
       "status": "up",
       "httpCode": 200,
-      "responseMs": 160,
-      "lastUp": "2026-12-05T02:33:42Z"
+      "responseMs": 241,
+      "lastUp": "2026-12-05T11:26:57Z"
     },
     "backstage": {
       "name": "Backstage",
       "url": "https://backstage.plateng.dev",
       "status": "up",
       "httpCode": 200,
-      "responseMs": 251,
-      "lastUp": "2026-12-05T02:33:42Z"
+      "responseMs": 325,
+      "lastUp": "2026-12-05T11:26:57Z"
     },
     "grafana": {
       "name": "Grafana",
       "url": "https://grafana.plateng.dev",
       "status": "up",
       "httpCode": 302,
-      "responseMs": 227,
-      "lastUp": "2026-12-05T02:33:42Z"
+      "responseMs": 285,
+      "lastUp": "2026-12-05T11:26:57Z"
     },
     "kargo": {
       "name": "Kargo",
       "url": "https://kargo.plateng.dev",
       "status": "up",
       "httpCode": 200,
-      "responseMs": 203,
-      "lastUp": "2026-12-05T02:33:42Z"
+      "responseMs": 467,
+      "lastUp": "2026-12-05T11:26:57Z"
     },
     "dex": {
       "name": "Dex",
       "url": "https://dex.plateng.dev/.well-known/openid-configuration",
       "status": "up",
       "httpCode": 200,
-      "responseMs": 223,
-      "lastUp": "2026-12-05T02:33:42Z"
+      "responseMs": 246,
+      "lastUp": "2026-12-05T11:26:57Z"
     }
   },
   "daily": [
@@ -585,8 +585,8 @@
     },
     {
       "date": "2026-12-05",
-      "checksTotal": 1,
-      "checksUp": 1,
+      "checksTotal": 2,
+      "checksUp": 2,
       "uptimePercent": 100
     }
   ]
